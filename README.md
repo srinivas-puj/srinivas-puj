@@ -1,25 +1,50 @@
-## Hi, I'm Pujari Srinivasulu
+## Hi, I'm Pujari Srinivasulu 👋
 
-Computer Science (IoT & Cybersecurity) student at Dayananda Sagar College of Engineering, Bengaluru.
+**Web Security • Penetration Testing • Privacy • Reverse Engineering**
 
 ### About Me
 
-- Interested in web authentication security, penetration testing and privacy-preserving systems.
-- Currently testing OTP and JWT implementations for common flaws like missing rate limits and token reuse.
-- Contributing to open-source reverse engineering tools: Rizin and Cutter.
+I'm a cybersecurity enthusiast working at the intersection of web security, privacy and reverse engineering.
+
+- Testing OTP and JWT authentication flows for real-world flaws
+- Building privacy-preserving tools like disposable-email sign-up
+- Contributing to open-source reverse engineering tools: Rizin and Cutter
+- Interested in penetration testing, network security and IoT systems
 
 ### Tech Stack
 
-<img src="https://skillicons.dev/icons?i=py,go,c,js,linux,kali,docker,aws&theme=dark" alt="Python, Go, C, JavaScript, Linux, Kali, Docker, AWS" />
+#### Security
 
-<img src="assets/burpsuite.svg" height="48" alt="Burp Suite" title="Burp Suite" />&nbsp;
-<img src="assets/owasp.svg" height="48" alt="OWASP ZAP" title="OWASP ZAP" />&nbsp;
-<img src="assets/wireshark.svg" height="48" alt="Wireshark" title="Wireshark" />&nbsp;
-<img src="assets/nmap.svg" height="48" alt="Nmap" title="Nmap" />&nbsp;
-<img src="assets/metasploit.svg" height="48" alt="Metasploit" title="Metasploit" />
+- Web authentication testing (OTP, JWT, sessions)
+- Vulnerability assessment & OWASP Top 10
+- Network analysis & reconnaissance
 
-### Connect
+<p>
+<img src="assets/burpsuite.svg" height="40" alt="Burp Suite" title="Burp Suite" />&nbsp;
+<img src="assets/owasp.svg" height="40" alt="OWASP ZAP" title="OWASP ZAP" />&nbsp;
+<img src="assets/wireshark.svg" height="40" alt="Wireshark" title="Wireshark" />&nbsp;
+<img src="assets/nmap.svg" height="40" alt="Nmap" title="Nmap" />&nbsp;
+<img src="assets/metasploit.svg" height="40" alt="Metasploit" title="Metasploit" />&nbsp;
+<img src="https://skillicons.dev/icons?i=kali&theme=dark" height="40" alt="Kali Linux" title="Kali Linux" />
+</p>
 
-- Email: [poojarisrinu96@gmail.com](mailto:poojarisrinu96@gmail.com)
-- LinkedIn: [linkedin.com/in/pujari-srinivasulu-a221b02b2](https://www.linkedin.com/in/pujari-srinivasulu-a221b02b2)
-- TryHackMe: [tryhackme.com/p/SrinivasPuj](https://tryhackme.com/p/SrinivasPuj)
+#### Reverse Engineering
+
+- Rizin & Cutter (contributor)
+- Static analysis of binaries
+
+#### Programming
+
+<img src="https://skillicons.dev/icons?i=py,go,c,cpp,java,js&theme=dark" height="40" alt="Python, Go, C, C++, Java, JavaScript" />
+
+#### Web & Cloud
+
+<img src="https://skillicons.dev/icons?i=react,nodejs,firebase,aws,docker,linux&theme=dark" height="40" alt="React, Node.js, Firebase, AWS, Docker, Linux" />
+
+### 🌐 Connect With Me
+
+<p>
+<a href="mailto:poojarisrinu96@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="40" alt="Email" title="Email" /></a>&nbsp;
+<a href="https://www.linkedin.com/in/pujari-srinivasulu-a221b02b2"><img src="https://skillicons.dev/icons?i=linkedin" height="40" alt="LinkedIn" title="LinkedIn" /></a>&nbsp;
+<a href="https://tryhackme.com/p/SrinivasPuj"><img src="assets/tryhackme.svg" height="40" alt="TryHackMe" title="TryHackMe" /></a>
+</p>
