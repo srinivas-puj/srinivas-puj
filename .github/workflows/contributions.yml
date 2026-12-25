@@ -1,0 +1,30 @@
+name: Update contribution cards
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: contributions
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Refresh cards
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 .github/update_contributions.py
+      - name: Commit if changed
+        run: |
+          git add README.md assets/contributions .github/contribution-logos
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update contribution cards"
+          git push
