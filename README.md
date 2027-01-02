@@ -20,6 +20,7 @@ I'm a cybersecurity enthusiast working at the intersection of web security, priv
 <a href="https://github.com/rizinorg/rizin/pulls?q=is%3Apr+author%3Asrinivas-puj"><img src="assets/contributions/rizinorg--rizin.svg" width="196" alt="Rizin: 0 merged, 1 under review" /></a>
 <a href="https://github.com/vivisect/vivisect/pulls?q=is%3Apr+author%3Asrinivas-puj"><img src="assets/contributions/vivisect--vivisect.svg" width="196" alt="Vivisect: 0 merged, 1 under review" /></a>
 <a href="https://github.com/honeynet/EventHorizon/pulls?q=is%3Apr+author%3Asrinivas-puj"><img src="assets/contributions/honeynet--EventHorizon.svg" width="196" alt="Honeynet: 0 merged, 1 under review" /></a>
+<a href="https://github.com/rapid7/metasploit-framework/pulls?q=is%3Apr+author%3Asrinivas-puj"><img src="assets/contributions/rapid7--metasploit-framework.svg" width="196" alt="metasploit-framework: 0 merged, 1 under review" /></a>
 </p>
 <!-- contributions:end -->
 
